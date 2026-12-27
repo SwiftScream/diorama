@@ -48,7 +48,7 @@ jobs:
       - name: Test and collect coverage
         run: scripts/coverage swiftpm macos
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           disable_search: true
           fail_ci_if_error: true
@@ -74,7 +74,7 @@ jobs:
       - name: Build, test, and collect coverage
         run: scripts/coverage ios
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           disable_search: true
           fail_ci_if_error: true
@@ -98,7 +98,7 @@ jobs:
       - name: Test DioramaURLSession and collect coverage
         run: scripts/coverage catalyst
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           disable_search: true
           fail_ci_if_error: true
@@ -142,7 +142,7 @@ jobs:
           apt-get update
           apt-get install --yes curl
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           disable_search: true
           fail_ci_if_error: true
